@@ -1,0 +1,14 @@
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\bin\Debug\net10.0\whileNum1A20.exe
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\bin\Debug\net10.0\whileNum1A20.deps.json
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\bin\Debug\net10.0\whileNum1A20.runtimeconfig.json
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\bin\Debug\net10.0\whileNum1A20.dll
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\bin\Debug\net10.0\whileNum1A20.pdb
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\whileNum1A20.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\whileNum1A20.AssemblyInfoInputs.cache
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\whileNum1A20.AssemblyInfo.cs
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\whileNum1A20.csproj.CoreCompileInputs.cache
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\whileNum1A20.dll
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\refint\whileNum1A20.dll
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\whileNum1A20.pdb
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\whileNum1A20.genruntimeconfig.cache
+C:\Users\auxiliarti\source\repos\whileNum1A20\whileNum1A20\obj\Debug\net10.0\ref\whileNum1A20.dll
